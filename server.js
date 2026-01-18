@@ -10,7 +10,7 @@ const express = require("express");
 const cors = require("cors");
 
 const app = express();
-const PORT = 4000;
+const PORT = process.env.PORT || 4000;
 
 // Middleware
 app.use(cors()); // Allow Cross-Origin requests from Next.js client
@@ -24,42 +24,42 @@ let items = [
     name: "Premium Wireless Headphones",
     price: 199.99,
     description: "High-quality sound with noise cancellation.",
-    image: "/assets/images/headphones.jpg",
+    image: "https://placehold.co/600x400/1a1a2e/ffffff?text=Wireless+Headphones",
   },
   {
     id: "2",
     name: "Ergonomic Office Chair",
     price: 249.5,
     description: "Comfortable support for long working hours.",
-    image: "/assets/images/chair.jpg",
+    image: "https://placehold.co/600x400/2d3748/ffffff?text=Office+Chair",
   },
   {
     id: "3",
     name: "Mechanical Keyboard",
     price: 129.0,
     description: "Tactile switches for the ultimate typing experience.",
-    image: "/assets/images/keyboard.jpg",
+    image: "https://placehold.co/600x400/4a5568/ffffff?text=Mechanical+Keyboard",
   },
   {
     id: "4",
     name: "Smart Watch Series 5",
     price: 299.99,
     description: "Track your fitness and stay connected.",
-    image: "/assets/images/Smar-Watch.jpg",
+    image: "https://placehold.co/600x400/1e3a8a/ffffff?text=Smart+Watch",
   },
   {
     id: "5",
     name: "4K Ultra HD Monitor",
     price: 350.0,
     description: "Crystal clear display for work and gaming.",
-    image: "/assets/images/4K-Monitor.jpg",
+    image: "https://placehold.co/600x400/0f172a/ffffff?text=4K+Monitor",
   },
   {
     id: "6",
     name: "USB-C Docking Station",
     price: 89.99,
     description: "Connect all your devices with a single cable.",
-    image: "/assets/images/Docker.jpg",
+    image: "https://placehold.co/600x400/374151/ffffff?text=USB-C+Dock",
   },
 ];
 
